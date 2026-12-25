@@ -1,4 +1,6 @@
 #include <iostream>
+#include <cstdlib>
+#include <ctime>
 
 using namespace std;
 
@@ -82,7 +84,7 @@ enOpType ReadQuestionsOpType()
 
 int Random(int From, int To)
 {
-    return rand() % (To - From + 1) + 1;
+    return rand() % (To - From + 1) + From;
 }
 
 enQuestionLevel RandomQuestionLevel()
