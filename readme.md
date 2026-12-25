@@ -118,10 +118,6 @@ After the results are displayed, enter:
 - `Y` to play again.
 - `N` to exit the game.
 
-## 📸 Game Preview
-
-_Add screenshots of your game here._
-
 ## 👨‍💻 Author
 
 Developed as a C++ programming practice project while learning programming fundamentals and problem-solving.
